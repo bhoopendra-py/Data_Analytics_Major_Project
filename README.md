@@ -3,44 +3,6 @@
 An end-to-end interactive Excel Analytics Dashboard designed to analyze sales performance, customer distribution, inventory pull, product profit margins, and regional store performance for retail operations.
 
 
-## 📌 Executive Summary Key Performance Indicators (KPIs)
-- Total Revenue: ₹3,01,401
-- Total Quantity Sold: 1,691 units
-- Total Profit: ₹1,31,086
-- Average Profit Margin: 55.40%
-     
-##  📊 Core Features & Analysis Breakdown
-### 1. 📈 Sales & Monthly Revenue Analytics
-- Track monthly trends comparing Sum of Revenue vs. Sum of Profit.
-- Highlight peak revenue months (e.g., July generating ₹32,671 in revenue and ₹13,266        in profit).
-### 2. 🏪 Store & Regional Performance
- Evaluate overall sales and revenue distribution across multiple physical locations:
-- Atlanta Downtown (Highest performer at ₹46,604 revenue)
-- LA Center (₹42,515 revenue)
-- NY Flagship (₹40,063 revenue)
-- Miami Beach (₹39,696 revenue)
-- Seattle Wharf (₹38,705 revenue)
-- Boston Common (₹27,552 revenue)
-- Interactive slicer support for East, North, South, and West regions.
-# 3. 👥 Customer Segmentation Distribution
-- Categorize customer purchasing volume across three core tiers:
-- Regular Customers: 843 units (50%)
-- Value Customers: 496 units (29%)
-- Premier Customers: 352 units (21%)
-# 4. 📦 Inventory Pull Analytics
- Monitor quantity sold by product category to optimize stock levels:
-- Beauty: 443 units
-- Home & Kitchen: 433 units
-- Apparel: 410 units
-- Electronics: 405 units
-
-# 5. 🏆 Product Winners & Profitability Analysis
- Track individual product profitability to identify top drivers:
-- Laptop Pro: Top profit generator at ₹49,600
-- Smart Watch v2: ₹15,200
-- Air Fryer XL & Fragrance Luxe: ₹8,760 each
-- Running Shoes: ₹7,930
-
 # 🗂️ Data Schema & Transactional Features
 The underlying data model processes row-level retail transactions with the following fields:
 | Column Name | Description | Example Value |
